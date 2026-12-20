@@ -1,6 +1,11 @@
-# 👋 Hey, I'm Rohan Verma!
+<!-- NAME ANIMATION -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Rohan+Verma;Mathlete+%F0%9F%A7%AE;AI+%26+Machine+Learning+Enthusiast;Turning+Mathematics+into+Intelligence+%F0%9F%A4%96" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=42&duration=2500&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&height=90&lines=ROHAN+VERMA;MATHLETE+%F0%9F%A7%AE;AI+ENGINEER+%F0%9F%A4%96" />
+</p>
+
+<!-- MATHEMATICAL GRAPH ANIMATION -->
+<p align="center">
+  <img src="./assets/math-surface-animation.gif" width="850" />
 </p>
 ### 🧮 Mathlete | 🤖 AI/ML Enthusiast | 💻 Aspiring AI Engineer
 
